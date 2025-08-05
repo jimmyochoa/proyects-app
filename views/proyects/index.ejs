@@ -1,0 +1,20 @@
+<%- include('../partials/header') %>
+<div class="container mt-4">
+  <h2>Proyectos</h2>
+  <a href="/proyects/add" class="btn btn-success mb-3">Agregar</a>
+  <table class="table">
+    <thead><tr><th>ID</th><th>Grupo</th><th>Título</th><th>Calificación</th><th></th></tr></thead>
+    <tbody>
+      <% proyectos.forEach(p => { %>
+        <tr>
+          <td><%= p.id %></td>
+          <td><%= p.grupo %></td>
+          <td><%= p.titulo %></td>
+          <td><%= p.calificacion %></td>
+          <td><a href="/proyects/<%= p.id %>" class="btn btn-sm btn-primary">Ver</a></td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</div>
+<%- include('../partials/footer') %>

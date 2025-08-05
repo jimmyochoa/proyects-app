@@ -1,0 +1,20 @@
+<%- include('../partials/header') %>
+<div class="container mt-4">
+  <h2>Nuevo Proyecto</h2>
+  <form method="POST" action="/proyects/save">
+    <div class="mb-3">
+      <label>Grupo</label>
+      <input name="grupo" class="form-control" required>
+    </div>
+    <div class="mb-3">
+      <label>Título</label>
+      <input name="titulo" class="form-control" required>
+    </div>
+    <div class="mb-3">
+      <label>Calificación</label>
+      <input type="number" name="calificacion" class="form-control" required>
+    </div>
+    <button class="btn btn-primary">Guardar</button>
+  </form>
+</div>
+<%- include('../partials/footer') %>
